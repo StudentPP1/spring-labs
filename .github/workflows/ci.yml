@@ -37,6 +37,10 @@ jobs:
         run: chmod +x mvnw
 
       - name: Build and test
+        env:
+          SPRING_DATASOURCE_URL: jdbc:postgresql://localhost:5432/test_db?options=-c%20timezone%3DUTC
+          SPRING_DATASOURCE_USERNAME: test
+          SPRING_DATASOURCE_PASSWORD: test
         run: ./mvnw -B clean verify
 
   docker-build:
