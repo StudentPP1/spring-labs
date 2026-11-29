@@ -10,7 +10,7 @@ info:
     та часткове оновлення за JSON Merge Patch (RFC 7386).
 
     Thymeleaf-фронтенд і REST API використовують спільні
-    TaskService, TaskRepository та базу даних PostgreSQL.
+    TaskService, Spring Data JPA репозиторії та базу даних PostgreSQL.
 
 servers:
   - url: http://localhost:8080

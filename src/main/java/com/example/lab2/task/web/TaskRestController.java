@@ -7,7 +7,6 @@ import com.example.lab2.task.dto.TaskDto;
 import com.example.lab2.task.dto.TaskPageDto;
 import com.example.lab2.task.dto.TaskRequest;
 import jakarta.validation.Valid;
-import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.servlet.support.ServletUriComponentsBuilder;
